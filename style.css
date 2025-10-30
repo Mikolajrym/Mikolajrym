@@ -1,0 +1,16 @@
+
+h{
+    color: rgb(212, 23, 23);
+    font-size: 16pt;
+}
+body
+{
+       font-family: "Lobster Two", sans-serif;
+       background-color: burlywood;
+       background-image: url(tło.jpg);
+}
+#bayern{
+    position : relative;
+    top : 25px;
+    left: 1px;
+}
