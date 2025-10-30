@@ -1,5 +1,5 @@
 
-h{
+h1{
     color: rgb(212, 23, 23);
     font-size: 16pt;
 }
@@ -8,9 +8,15 @@ body
        font-family: "Lobster Two", sans-serif;
        background-color: burlywood;
        background-image: url(tło.jpg);
+       max-width: 800px;
+       margin: auto;
 }
 #bayern{
     position : relative;
-    top : 25px;
-    left: 1px;
+ 
+}
+
+div{
+    background-color: antiquewhite;
+    padding: 30px;
 }
